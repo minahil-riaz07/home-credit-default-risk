@@ -1,0 +1,14 @@
+scikit-learn==1.5.2
+imbalanced-learn==0.12.4
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+plotly==7.2.0
+streamlit==1.68.0
+nbformat==5.11.1
+nbconvert
+jupyter
+joblib
+fpdf2
